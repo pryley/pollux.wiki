@@ -6,7 +6,7 @@ To use, copy and paste into the `Post Type Meta Boxes` field in the Pollux plugi
 
 ```yaml
 standard:
-  title: 'Standard Fields'
+  title: Standard Fields
   post_types:
     - post
     - page
@@ -16,10 +16,10 @@ standard:
   fields:
     text:
       name: Text
-      label_description: 'Some description'
-      desc: 'Text description'
+      label_description: Some description
+      desc: Text description
       type: text
-      std: 'Default text value'
+      std: Default text value
       clone: true
     checkbox:
       name: Checkbox
@@ -39,16 +39,16 @@ standard:
         value2: Label2
       multiple: false
       std: value2
-      placeholder: 'Select an Item'
+      placeholder: Select an Item
     hidden:
       type: hidden
-      std: 'Hidden value'
+      std: Hidden value
     password:
       name: Password
       type: password
     textarea:
       name: Textarea
-      desc: 'Textarea description'
+      desc: Textarea description
       type: textarea
       cols: 20
       rows: 3
@@ -59,10 +59,10 @@ standard:
         minlength: 7
     messages:
       password:
-        required: 'Password is required'
-        minlength: 'Password must be at least 7 characters'
+        required: Password is required
+        minlength: Password must be at least 7 characters
 advanced:
-  title: 'Advanced Fields'
+  title: Advanced Fields
   post_types:
     - post
     - page
@@ -70,7 +70,7 @@ advanced:
     heading1:
       type: heading
       name: Heading
-      desc: 'Optional description for this heading'
+      desc: Optional description for this heading
     slider:
       name: Slider
       type: slider
@@ -87,7 +87,7 @@ advanced:
       min: 0
       step: 5
     date:
-      name: 'Date picker'
+      name: Date picker
       type: date
       js_options:
         appendText: (yyyy-mm-dd)
@@ -96,24 +96,24 @@ advanced:
         changeYear: true
         showButtonPanel: true
     datetime:
-      name: 'Datetime picker'
+      name: Datetime picker
       type: datetime
       js_options:
         stepMinute: 15
         showTimepicker: true
     time:
-      name: 'Time picker'
+      name: Time picker
       type: time
       js_options:
         stepMinute: 5
         showSecond: true
         stepSecond: 10
     color:
-      name: 'Color picker'
+      name: Color picker
       type: color
     checkbox_list:
-      name: 'Checkbox list'
-      type: 'checkbox_list'
+      name: Checkbox list
+      type: checkbox_list
       options:
         value1: Label1
         value2: Label2
@@ -127,12 +127,12 @@ advanced:
       clone: false
     email:
       name: Email
-      desc: 'Email description'
+      desc: Email description
       type: email
       std: name@email.com
     range:
       name: Range
-      desc: 'Range description'
+      desc: Range description
       type: range
       min: 0
       max: 100
@@ -140,12 +140,12 @@ advanced:
       std: 0
     url:
       name: URL
-      desc: 'URL description'
+      desc: URL description
       type: url
-      std: 'http://google.com'
+      std: http://google.com
     oembed:
       name: oEmbed
-      desc: 'oEmbed description'
+      desc: oEmbed description
       type: oembed
     select_advanced:
       name: Select
@@ -154,7 +154,7 @@ advanced:
         value1: Label1
         value2: Label2
       multiple: false
-      placeholder: 'Select an Item'
+      placeholder: Select an Item
     taxonomy:
       name: Taxonomy
       type: taxonomy
@@ -162,26 +162,26 @@ advanced:
       field_type: checkbox_list
       query_args: {  }
     taxonomy_advanced:
-      name: 'Taxonomy Advanced'
+      name: Taxonomy Advanced
       type: taxonomy_advanced
       clone: true
       taxonomy: category
       field_type: select_tree
       query_args: {  }
     pages:
-      name: 'Posts (Pages)'
+      name: Posts (Pages)
       type: post
       post_type: page
       field_type: select_advanced
-      placeholder: 'Select an Item'
+      placeholder: Select an Item
       query_args:
         post_status: publish
         posts_per_page: -1
     wysiwyg:
-      name: 'WYSIWYG / Rich Text Editor'
+      name: WYSIWYG / Rich Text Editor
       type: wysiwyg
       raw: false
-      std: 'WYSIWYG default value'
+      std: WYSIWYG default value
       options:
         textarea_rows: 4
         teeny: true
@@ -189,37 +189,37 @@ advanced:
     divider1:
       type: divider
     file:
-      name: 'File Upload'
+      name: File Upload
       type: file
     file_advanced:
-      name: 'File Advanced Upload'
+      name: File Advanced Upload
       type: file_advanced
       max_file_uploads: 4
-      mime_type: 'application,audio,video'
+      mime_type: application,audio,video
     imgadv:
-      name: 'Image Advanced Upload (Recommended)'
+      name: Image Advanced Upload (Recommended)
       type: image_advanced
       force_delete: false
       max_file_uploads: 2
       max_status: true
     image_upload:
-      name: 'Image Upload'
+      name: Image Upload
       type: image_upload
       force_delete: false
       max_file_uploads: 2
       max_status: true
     plupload:
-      name: 'Plupload Image (Alias of Image Upload)'
+      name: Plupload Image (Alias of Image Upload)
       type: plupload_image
       force_delete: false
       max_file_uploads: 2
       max_status: true
     thickbox:
-      name: 'Thickbox Image Upload'
+      name: Thickbox Image Upload
       type: thickbox_image
       force_delete: false
     image:
-      name: 'Image Upload'
+      name: Image Upload
       type: image
       force_delete: false
       max_file_uploads: 2
@@ -231,12 +231,12 @@ advanced:
       max_status: true
     button:
       type: button
-      name: 'My button'
+      name: My button
     text_list:
-      name: 'Text List'
+      name: Text List
       type: text_list
       options:
-        Placehold1: Label1
-        Placehold2: Label2
-        Placehold3: Label3
+        Placeholder 1: Label 1
+        Placeholder 2: Label 2
+        Placeholder 3: Label 3
 ```
