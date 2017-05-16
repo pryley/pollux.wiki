@@ -26,22 +26,24 @@ metaboxes:
       is_page_template: template-contact.php
     fields:
       address:
-        name: Address
         type: text
-        class: full-width
+        name: Address
         std: Hill of Tara, Meath, Ireland
+        attributes:
+          class: large-text
       location:
-        name: Location
         type: map
-        std: 53.5788114, -6.613843, 15
+        name: Location
         address_field: address
-        api_key: ''
+        std: 53.5788114, -6.613843, 15
+        api_key: google_maps
       shortcode:
+        type: text
         name: Custom Form
         placeholder: Enter a custom Contact Form shortcode here
-        type: text
-        class: full-width
         desc: Replace the default contact form by entering a custom contact form shortcode here.
+        attributes:
+          class: large-text
   gallery_options:
     post_types: page
     title: Gallery Options
