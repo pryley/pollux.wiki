@@ -72,7 +72,6 @@ metaboxes:
     fields:
       media:
         type: image_advanced
-        size: thumbnail
 
 post_types:
   gallery:
