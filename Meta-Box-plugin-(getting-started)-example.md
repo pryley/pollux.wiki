@@ -113,7 +113,7 @@ advanced:
       type: color
     checkbox_list:
       name: 'Checkbox list'
-      typ: 'checkbox_list'
+      type: 'checkbox_list'
       options:
         value1: Label1
         value2: Label2
