@@ -1,6 +1,6 @@
 The following contains all of the meta box fields found in the [Meta Box plugin getting started](https://metabox.io/docs/getting-started/) demo file.
 
-Please see "meta_boxes_demo.yml" for detailed information on adding meta-boxes.
+Please see [Adding Meta Boxes](https://github.com/geminilabs/pollux/wiki/Adding-Meta-Boxes) for detailed information on adding meta-boxes.
 
 To use, copy and paste into the `Post Type Meta Boxes` field in the Pollux plugin settings.
 
