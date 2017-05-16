@@ -1,6 +1,4 @@
-The way you enter Meta-boxes in Pollux is almost identical to the meta-box arrays you create with the Meta Box plugin except for a couple caveats mentioned below.
-
-Here are the few changes you must be aware of:
+The way you enter Meta-boxes in Pollux is almost identical to the meta-box arrays you create with the Meta Box plugin except for the following few changes which you must be aware of:
 
 1. In the Meta Box plugin you enter an "ID" key inside the meta-box arrays and in each meta-box field array. In Pollux, you enter the "ID" as the array key for each meta-box and meta-box field.
 
