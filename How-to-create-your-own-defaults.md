@@ -1,4 +1,8 @@
-This optional file contains all configuration settings in a single file. You may edit it and place in either the same location as your wp-config.php, or one dir above it (recommended). If this file exists, it will act as the new plugin defaults. You may also add a `disable_config` option to completely disable the Pollux Settings admin page UI.
+This optional file contains all configuration settings in a single file. You may edit it and place in either one directory above your webroot (recommended), or in the same location as your `wp-config.php`. If you choose the latter, make sure you add a rule to your `.htaccess` to disable access to the `pollux.yml` file from the browser.
+
+If the `pollux.yml` file exists, Pollux with use it as the new plugin defaults.
+
+You may also add a `disable_config` option to completely disable the Pollux Settings admin page UI.
 
 ```yaml
 disable_config: false
