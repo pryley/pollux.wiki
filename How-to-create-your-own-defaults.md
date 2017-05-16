@@ -4,6 +4,8 @@ If the `pollux.yml` file exists, Pollux with use it as the new plugin defaults.
 
 You may also add a `disable_config` option to completely disable the Pollux Settings admin page UI.
 
+## Example `pollux.yml` file
+
 ```yaml
 disable_config: false
 disable_posts: false
