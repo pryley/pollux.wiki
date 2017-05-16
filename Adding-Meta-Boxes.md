@@ -6,9 +6,9 @@ Here are the few changes you must be aware of:
 
 2. Unlike the Meta Box plugin, all meta-boxes must have a unique ID, and all meta-box fields within a meta-box must also have a unique ID.
 
-3. Please see "meta_box_conditions.yml" for information on how to use the "condition" and "depends" keys
+3. Please see [Meta Box Conditions](https://github.com/geminilabs/pollux/wiki/Meta-Box-Conditions) for information on how to use the "condition" and "depends" keys
 
-Please see "meta_box_plugin_getting_started_demo.yml" for more information about available options for both meta-boxes and meta-box fields.
+Please see [Meta Box plugin (getting started) example](https://github.com/geminilabs/pollux/wiki/Meta-Box-plugin-(getting-started)-example) for more information about available options for both meta-boxes and meta-box fields.
 
 ## Example configuration for the "Post Type Meta Boxes" field
 
@@ -25,7 +25,7 @@ front_page:
   # This key is the Meta Box title
   title: Front Page Options
 
-  # This key defines one or more Meta Box conditions (see "meta_box_conditions.yml" for more information)
+  # This key defines one or more Meta Box conditions
   condition:
     is_front_page: true
 
