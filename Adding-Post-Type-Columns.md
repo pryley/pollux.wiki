@@ -35,7 +35,7 @@ columns:
 my_awesome_column: Awesome!
 ```
 
-3. Finally, you must add a custom filter in your Theme's functions.php file to populate the custom column with a value:
+3. Finally, you must create a special file called `pollux-hooks.php` and place it either in your root web directory, or in the wp-content directory. Once you have created the file, add a custom filter in it to populate the custom column with a value:
 
 ```php
 add_filter( 'pollux/post_type/column/my_awesome_column', function() {
