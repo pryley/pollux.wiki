@@ -39,6 +39,6 @@ my_awesome_column: Awesome!
 
 ```php
 add_filter( 'pollux/post_type/column/my_awesome_column', function() {
-    return 'Awesome!';
+    return PostMeta::get('awesome_value');
 });
 ```
