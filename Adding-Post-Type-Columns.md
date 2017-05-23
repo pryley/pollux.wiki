@@ -38,7 +38,9 @@ my_awesome_column: Awesome!
 3. Finally, you must create a special file called `pollux-hooks.php` and place it either in your root web directory, or in the wp-content directory. Once you have created the file, add a custom filter in it to populate the custom column with a value:
 
 ```php
-add_filter( 'pollux/post_type/column/my_awesome_column', function() {
-    return PostMeta::get( 'awesome_value' );
+add_filter( 'pollux/post_type/column/my_awesome_column', function( $value, $post_id ) {
+    return PostMeta::get( 'awesome_value', [
+        'fallback' => $value,
+    ]);
 });
 ```
