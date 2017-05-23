@@ -38,7 +38,7 @@ my_awesome_column: Awesome!
 3. Finally, you must add a custom filter in your Theme's functions.php file to populate the custom column with a value:
 
 ```php
-add_filter( 'pollux/post_type/column/my_custom_column", function() {
+add_filter( 'pollux/post_type/column/my_awesome_column', function() {
     return 'Awesome!';
 });
 ```
